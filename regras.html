@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regras das aulas | Diego Tavares</title>
+<meta name="description" content="Regras das aulas de tênis com Diego Tavares: remarcação, chuva, validade do plano e faltas.">
+<meta name="theme-color" content="#17544f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23dcf24a'/%3E%3Cpath d='M18 14Q48 50 18 86M82 14Q52 50 82 86' fill='none' stroke='white' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo lona regras-topo">
+  <div>
+    <div class="texto">
+      <img class="logo" src="logo.png" width="890" height="490" alt="Diego Tavares, professor de tênis">
+      <h1>Regras das aulas</h1>
+      <p>Leia com atenção antes de começar. Estas regras valem para todos os planos.</p>
+    </div>
+    <div class="escolhido" id="escolhido">
+      <p id="plano-nome">Você ainda não escolheu um plano.</p>
+      <p class="valor" id="plano-valor" hidden></p>
+      <p id="plano-aulas" hidden></p>
+      <a href="planos.html" id="plano-link">Ver os planos</a>
+    </div>
+  </div>
+</header>
+<main class="planos">
+  <div class="campo regras">
+    <section>
+      <h2>Remarcar a aula</h2>
+      <p class="chave">8 horas antes</p>
+      <p>Você pode remarcar, desde que avise com pelo menos 8 horas de antecedência ao treino.</p>
+    </section>
+    <section>
+      <h2>Chuva ou imprevistos</h2>
+      <p class="chave">Aula remarcada</p>
+      <p>Em caso de chuva ou outras condições adversas, a aula do dia também será remarcada.</p>
+    </section>
+    <section>
+      <h2>Validade do plano</h2>
+      <p class="chave">30 dias</p>
+      <p>A quantidade de aulas do seu plano tem duração de 30 dias.</p>
+    </section>
+    <section>
+      <h2>Falta sem aviso</h2>
+      <p class="chave">Aula computada</p>
+      <p>Se você não comparecer e não houver aviso prévio ou justificativa, a aula será computada como dada.</p>
+    </section>
+  </div>
+  <div class="comecar">
+    <p id="comecar-texto">Escolha um plano para começar.</p>
+    <a class="escolher cheio" id="comecar" href="planos.html">Ver os planos</a>
+  </div>
+</main>
+<footer>
+  <img src="logo.png" width="890" height="490" alt="Diego Tavares, professor de tênis">
+  <a href="index.html">Voltar ao início</a>
+</footer>
+<script>
+{
+  const whatsapp = '5583987190355';
+  const planos = {
+    1: ['Individual, uma vez por semana', 'R$ 280 por mês', '4 aulas de 1 hora no mês'],
+    2: ['Individual, duas vezes por semana', 'R$ 500 por mês', '8 aulas de 1 hora no mês'],
+    3: ['Em dupla, uma vez por semana', 'R$ 200 por mês', 'Valor para cada aluno, com 4 aulas de 1 hora no mês'],
+    4: ['Em dupla, duas vezes por semana', 'R$ 350 por mês', 'Valor para cada aluno, com 8 aulas de 1 hora no mês']
+  };
+  const n = new URLSearchParams(location.search).get('plano');
+  const p = planos[n];
+  if (p) ['plano-nome', 'plano-valor', 'plano-aulas'].forEach((id, i) => {
+    const el = document.getElementById(id);
+    el.textContent = (i ? '' : 'Seu plano: ') + p[i];
+    el.hidden = false;
+  });
+  if (p) {
+    const link = document.getElementById('plano-link');
+    link.textContent = 'Trocar de plano';
+    link.href = 'planos.html#' + (n > 2 ? 'dupla' : 'individual');
+    const mensagem = [
+      'Olá, Diego! Quero começar as aulas de tênis.',
+      '',
+      '*Plano:* ' + p[0],
+      '*Valor:* ' + p[1] + (n > 2 ? ' para cada aluno' : ''),
+      '*Aulas:* ' + (n % 2 ? 4 : 8) + ' aulas de 1 hora no mês',
+      '',
+      'Já li as regras das aulas.'
+    ].join('\n');
+    document.getElementById('comecar-texto').textContent = 'Leu as regras? Fale comigo no WhatsApp. A mensagem já vai com o plano que você escolheu.';
+    const botao = document.getElementById('comecar');
+    botao.textContent = 'Quero começar';
+    botao.href = 'https://wa.me/' + whatsapp + '?text=' + encodeURIComponent(mensagem);
+  }
+}
+</script>
+</body>
+</html>

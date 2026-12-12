@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pacotes de aulas mensais | Diego Tavares</title>
+<meta name="description" content="Pacotes mensais de aulas de tênis com Diego Tavares, individuais ou em dupla.">
+<meta name="theme-color" content="#17544f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23dcf24a'/%3E%3Cpath d='M18 14Q48 50 18 86M82 14Q52 50 82 86' fill='none' stroke='white' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="g" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#f2ff8a"/><stop offset=".55" stop-color="#dcf24a"/><stop offset="1" stop-color="#a3b829"/></radialGradient></defs><symbol id="bola" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="url(#g)"/><path d="M19 16Q46 50 19 84M81 16Q54 50 81 84" fill="none" stroke="#fffef2" stroke-width="5"/></symbol>
+<clipPath id="aro"><ellipse rx="56" ry="74"/></clipPath>
+<symbol id="raquete" viewBox="-75 -95 150 330" overflow="visible">
+  <path d="M-45 -80V80M-30 -80V80M-15 -80V80M0 -80V80M15 -80V80M30 -80V80M45 -80V80M-62 -60H62M-62 -45H62M-62 -30H62M-62 -15H62M-62 0H62M-62 15H62M-62 30H62M-62 45H62M-62 60H62" clip-path="url(#aro)" style="stroke:var(--corda,#fffaf3)" stroke-width="2" fill="none" opacity=".85"/>
+  <path d="M-40 57Q-14 96 -7 132M40 57Q14 96 7 132" fill="none" stroke="currentColor" stroke-width="11"/>
+  <ellipse rx="60" ry="78" fill="none" stroke="currentColor" stroke-width="12"/>
+  <path d="M-50 -46A60 78 0 0 1 20 -76" fill="none" stroke="#fff" stroke-width="3.5" opacity=".6" stroke-linecap="round"/>
+  <path d="M-10 126H10V150H-10Z" fill="currentColor"/>
+  <rect x="-11" y="144" width="22" height="84" rx="5" style="fill:var(--cabo,#fffaf3)"/>
+  <path d="M-11 160L11 152M-11 176L11 168M-11 192L11 184M-11 208L11 200" stroke="#b9b3a8" stroke-width="2.5"/>
+</symbol></svg>
+<header class="topo lona">
+  <div>
+    <div class="texto">
+      <img class="logo" src="logo.png" width="890" height="490" alt="Diego Tavares, professor de tênis">
+      <h1>Pacotes de aulas mensais</h1>
+      <p>Aulas de tênis comigo, Diego Tavares, do iniciante ao avançado. Treine sozinho ou traga um parceiro.</p>
+    </div>
+    <img class="foto" src="diego.webp" width="554" height="687" alt="Diego Tavares em quadra, segurando a raquete">
+  </div>
+</header>
+<main class="planos">
+  <h2 class="pergunta">Como você quer treinar?</h2>
+  <div class="opcoes">
+    <button type="button" class="opcao" id="opcao-individual" data-tipo="individual" aria-expanded="false" aria-controls="painel-individual">
+      <span class="txt"><strong>Individual</strong><span>Só você e o professor em quadra.</span><em>Ver planos</em></span>
+      <svg viewBox="0 0 260 300" aria-hidden="true"><g transform="translate(150 120) rotate(28)" color="#3f6bea"><use href="#raquete" x="-75" y="-95" width="150" height="330"/></g><use href="#bola" x="196" y="196" width="58" height="58"/></svg>
+    </button>
+    <button type="button" class="opcao" id="opcao-dupla" data-tipo="dupla" aria-expanded="false" aria-controls="painel-dupla">
+      <span class="txt"><strong>Em dupla</strong><span>Você e um parceiro treinando juntos.</span><em>Ver planos</em></span>
+      <svg viewBox="0 0 260 300" aria-hidden="true"><g transform="translate(168 122) rotate(32)" color="#3f6bea"><use href="#raquete" x="-75" y="-95" width="150" height="330"/></g><g transform="translate(92 122) rotate(-32)" color="#9a4fb5"><use href="#raquete" x="-75" y="-95" width="150" height="330"/></g><use href="#bola" x="101" y="232" width="58" height="58"/></svg>
+    </button>
+  </div>
+  <div class="painel" id="painel-individual" role="region" aria-labelledby="opcao-individual" tabindex="-1" hidden>
+  <div class="campo">
+    <section class="plano">
+      <h2>Individual, uma vez por semana</h2>
+      <p class="preco"><b>R$&nbsp;280</b> por mês<span>R$&nbsp;70,00 por aula</span></p>
+      <ul class="dados">
+        <li><b>1x</b>por semana</li>
+        <li><b>4</b>aulas no mês</li>
+        <li><b>1h</b>cada aula</li>
+      </ul>
+      <div class="mes" role="img" aria-label="1 aula em cada uma das 4 semanas do mês">
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 1</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 2</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 3</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 4</div>
+      </div>
+      <p>Uma hora por semana só sua em quadra, com um treino montado para o seu momento no tênis.</p>
+      <ul class="beneficios">
+        <li>Professor com várias capacitações pela CBT, a Confederação Brasileira de Tênis.</li>
+        <li>Atenção exclusiva: eu acompanho cada golpe e corrijo na hora.</li>
+        <li>Serve para qualquer nível: iniciante, intermediário ou avançado.</li>
+        <li>Um compromisso fixo na semana, fácil de encaixar na rotina.</li>
+      </ul>
+      <a class="escolher" href="regras.html?plano=1">Quero 1x por semana</a>
+    </section>
+    <div class="rede" aria-hidden="true"></div>
+    <section class="plano">
+      <p class="selo">Vale mais a pena</p>
+      <h2>Individual, duas vezes por semana</h2>
+      <p class="preco"><b>R$&nbsp;500</b> por mês<span>R$&nbsp;62,50 por aula</span></p>
+      <ul class="dados">
+        <li><b>2x</b>por semana</li>
+        <li><b>8</b>aulas no mês</li>
+        <li><b>1h</b>cada aula</li>
+      </ul>
+      <div class="mes" role="img" aria-label="2 aulas em cada uma das 4 semanas do mês">
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 1</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 2</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 3</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 4</div>
+      </div>
+      <p class="vantagem"><b>O dobro de aulas sem pagar o dobro.</b> Oito aulas no valor do plano de uma vez por semana custariam R$&nbsp;560. Aqui você paga R$&nbsp;500 e economiza R$&nbsp;60 por mês.</p>
+      <p>O dobro de tempo em quadra, para quem quer ganhar ritmo e fixar mais rápido o que treina.</p>
+      <ul class="beneficios">
+        <li>O mesmo acompanhamento individual, com professor de várias capacitações pela CBT.</li>
+        <li>Menos dias entre uma aula e outra, o que ajuda o corpo a guardar o movimento.</li>
+        <li>Mais espaço para trabalhar técnica, movimentação e jogo no mesmo mês.</li>
+        <li>Também para todos os níveis: o treino se ajusta ao iniciante, ao intermediário e ao avançado.</li>
+      </ul>
+      <a class="escolher cheio" href="regras.html?plano=2">Quero 2x por semana</a>
+    </section>
+  </div>
+  </div>
+  <div class="painel" id="painel-dupla" role="region" aria-labelledby="opcao-dupla" tabindex="-1" hidden>
+  <div class="campo">
+    <section class="plano">
+      <h2>Em dupla, uma vez por semana</h2>
+      <p class="preco"><b>R$&nbsp;200</b> por mês para cada aluno<span>R$&nbsp;50,00 por aula para cada um</span></p>
+      <ul class="dados">
+        <li><b>1x</b>por semana</li>
+        <li><b>4</b>aulas no mês</li>
+        <li><b>1h</b>cada aula</li>
+      </ul>
+      <div class="mes" role="img" aria-label="1 aula em cada uma das 4 semanas do mês">
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 1</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 2</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 3</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 4</div>
+      </div>
+      <p class="vantagem"><b>Cada um economiza R$&nbsp;80 por mês.</b> No plano individual de uma vez por semana, as mesmas 4 aulas custam R$&nbsp;280. Em dupla, cada aluno paga R$&nbsp;200.</p>
+      <p>Uma hora por semana em quadra com quem você gosta de jogar, com orientação do professor para os dois.</p>
+      <ul class="beneficios">
+        <li>Professor com várias capacitações pela CBT, a Confederação Brasileira de Tênis.</li>
+        <li>Troca de bola e situações de jogo com um parceiro de verdade do outro lado.</li>
+        <li>Treinar com companhia motiva e ajuda a manter a frequência.</li>
+        <li>Para iniciantes, intermediários e avançados.</li>
+      </ul>
+      <a class="escolher" href="regras.html?plano=3">Quero em dupla, 1x por semana</a>
+    </section>
+    <div class="rede" aria-hidden="true"></div>
+    <section class="plano">
+      <p class="selo">Vale mais a pena</p>
+      <h2>Em dupla, duas vezes por semana</h2>
+      <p class="preco"><b>R$&nbsp;350</b> por mês para cada aluno<span>R$&nbsp;43,75 por aula para cada um</span></p>
+      <ul class="dados">
+        <li><b>2x</b>por semana</li>
+        <li><b>8</b>aulas no mês</li>
+        <li><b>1h</b>cada aula</li>
+      </ul>
+      <div class="mes" role="img" aria-label="2 aulas em cada uma das 4 semanas do mês">
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 1</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 2</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 3</div>
+        <div><span><svg viewBox="0 0 100 100"><use href="#bola"/></svg><svg viewBox="0 0 100 100"><use href="#bola"/></svg></span>Semana 4</div>
+      </div>
+      <p class="vantagem"><b>Cada um economiza R$&nbsp;150 por mês.</b> No plano individual de duas vezes por semana, as mesmas 8 aulas custam R$&nbsp;500. Em dupla, cada aluno paga R$&nbsp;350.</p>
+      <p>O dobro de tempo em quadra para a dupla evoluir junta e ganhar ritmo de jogo.</p>
+      <ul class="beneficios">
+        <li>O mesmo acompanhamento, com professor de várias capacitações pela CBT.</li>
+        <li>Menos dias entre uma aula e outra, o que ajuda a fixar os golpes.</li>
+        <li>Mais tempo para treinar saque, devolução, posicionamento e pontos.</li>
+        <li>Também para todos os níveis: o treino se ajusta à dupla.</li>
+      </ul>
+      <a class="escolher cheio" href="regras.html?plano=4">Quero em dupla, 2x por semana</a>
+    </section>
+  </div>
+  </div>
+</main>
+<footer>
+  <img src="logo.png" width="890" height="490" alt="Diego Tavares, professor de tênis">
+  <a href="index.html">Voltar ao início</a>
+</footer>
+<script>
+{
+  const opcoes = [...document.querySelectorAll('.opcao')];
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const abrir = (tipo, rolar) => {
+    for (const o of opcoes) {
+      const ativa = o.dataset.tipo === tipo;
+      o.setAttribute('aria-expanded', ativa);
+      o.querySelector('em').textContent = ativa ? 'Planos abaixo' : 'Ver planos';
+      document.getElementById('painel-' + o.dataset.tipo).hidden = !ativa;
+    }
+    if (!rolar) return;
+    const painel = document.getElementById('painel-' + tipo);
+    painel.focus({ preventScroll: true });
+    painel.scrollIntoView({ behavior: calmo ? 'auto' : 'smooth', block: 'start' });
+  };
+  for (const o of opcoes) o.addEventListener('click', () => {
+    history.replaceState(null, '', '#' + o.dataset.tipo);
+    abrir(o.dataset.tipo, true);
+  });
+  // Quem volta da página de regras encontra a mesma opção aberta
+  const inicial = location.hash.slice(1);
+  if (opcoes.some(o => o.dataset.tipo === inicial)) abrir(inicial, true);
+}
+</script>
+</body>
+</html>
