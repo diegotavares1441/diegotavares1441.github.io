@@ -150,3 +150,7 @@ footer .duvida{display:block;width:100%;max-width:720px;margin-bottom:14px;paddi
 footer .duvida:hover{background:var(--lona2)}
 .duvida strong{display:block;margin-bottom:6px;font-size:23px;font-weight:800;line-height:1.2;color:var(--bola)}
 .duvida span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+
+/* selo azul ao lado de CBT */
+.cbt{white-space:nowrap;font-weight:700}
+.verificado{width:1.3em;height:1.3em;margin-left:.25em;vertical-align:-.27em}
