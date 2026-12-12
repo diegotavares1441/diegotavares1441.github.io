@@ -144,3 +144,9 @@ html{background:#fff}
 /* botão final da página de regras */
 .comecar{max-width:560px;margin:clamp(30px,4vw,48px) auto 0;display:grid;gap:20px;text-align:center}
 .comecar .escolher{min-height:68px;font-size:21px}
+
+/* aviso de dúvidas no rodapé */
+footer .duvida{display:block;width:100%;max-width:720px;margin-bottom:14px;padding:24px 28px;border-radius:16px;background:var(--lona);color:var(--linha);font-weight:500;text-align:center;text-decoration:none;transition:background .15s}
+footer .duvida:hover{background:var(--lona2)}
+.duvida strong{display:block;margin-bottom:6px;font-size:23px;font-weight:800;line-height:1.2;color:var(--bola)}
+.duvida span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
